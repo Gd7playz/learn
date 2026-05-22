@@ -1,10 +1,32 @@
-.logbox {
+body {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: bisque;
+    min-height: 100vh;
+    /* Make the body take the full screen height */
+    margin: 0;
+    /* Clear browser default margins */
+}
+
+
+.logbox {
+    display: flex;
+    background-color: grey;
+    justify-content: center;
+    align-items: center;
     flex-direction: column;
-    border: 2px solid rgb(255, 255, 255);
+    border: 5px solid rgb(28, 27, 27);
     border-radius: 25px;
-    width: 250px;
-    height: 250px;
+    width: 400px;
+    height: 600px;
+    gap: 5px;
+}
+
+.ctn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 10px solid red;
+    width: fit-content;
 }
