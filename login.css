@@ -1,0 +1,10 @@
+.logbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 25px;
+    width: 250px;
+    height: 250px;
+}
